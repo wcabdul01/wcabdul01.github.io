@@ -176,3 +176,6 @@ facebook.com, 1835600290978267, RESELLER, c3e20eee3f780d68
 
 # Meta Audience Network (Hoooplanto: business ID, covers all its properties)
 facebook.com, 2301221646611196, DIRECT, c3e20eee3f780d68
+
+# Google AdMob (Hoooplanto, bidding through LevelPlay)
+google.com, pub-8945451248820672, DIRECT, f08c47fec0942fa0
