@@ -2,10 +2,105 @@
   "channel": "",
   "episodes": {},
   "videos": {
-    "1": { "land": "episodes/e1-land2.mp4", "port": "episodes/e1-port.mp4" },
-    "2": { "land": "episodes/e2-land2.mp4", "port": "episodes/e2-port.mp4" },
-    "3": { "land": "episodes/e3-land2.mp4", "port": "episodes/e3-port.mp4" },
-    "4": { "land": "episodes/e4-land2.mp4", "port": "episodes/e4-port.mp4" },
-    "5": { "land": "episodes/e5-land2.mp4", "port": "episodes/e5-port.mp4" }
+    "1": {
+      "land": "episodes/e1-land3.mp4",
+      "port": "episodes/e1-port3.mp4"
+    },
+    "2": {
+      "land": "episodes/e2-land3.mp4",
+      "port": "episodes/e2-port3.mp4"
+    },
+    "3": {
+      "land": "episodes/e3-land3.mp4",
+      "port": "episodes/e3-port3.mp4"
+    },
+    "4": {
+      "land": "episodes/e4-land3.mp4",
+      "port": "episodes/e4-port3.mp4"
+    },
+    "5": {
+      "land": "episodes/e5-land3.mp4",
+      "port": "episodes/e5-port3.mp4"
+    },
+    "6": {
+      "land": "episodes/e6-land3.mp4",
+      "port": "episodes/e6-port3.mp4"
+    },
+    "7": {
+      "land": "episodes/e7-land3.mp4",
+      "port": "episodes/e7-port3.mp4"
+    },
+    "8": {
+      "land": "episodes/e8-land3.mp4",
+      "port": "episodes/e8-port3.mp4"
+    },
+    "9": {
+      "land": "episodes/e9-land3.mp4",
+      "port": "episodes/e9-port3.mp4"
+    },
+    "10": {
+      "land": "episodes/e10-land3.mp4",
+      "port": "episodes/e10-port3.mp4"
+    },
+    "11": {
+      "land": "episodes/e11-land3.mp4",
+      "port": "episodes/e11-port3.mp4"
+    },
+    "12": {
+      "land": "episodes/e12-land3.mp4",
+      "port": "episodes/e12-port3.mp4"
+    },
+    "13": {
+      "land": "episodes/e13-land3.mp4",
+      "port": "episodes/e13-port3.mp4"
+    },
+    "14": {
+      "land": "episodes/e14-land3.mp4",
+      "port": "episodes/e14-port3.mp4"
+    },
+    "15": {
+      "land": "episodes/e15-land3.mp4",
+      "port": "episodes/e15-port3.mp4"
+    },
+    "16": {
+      "land": "episodes/e16-land3.mp4",
+      "port": "episodes/e16-port3.mp4"
+    },
+    "17": {
+      "land": "episodes/e17-land3.mp4",
+      "port": "episodes/e17-port3.mp4"
+    },
+    "18": {
+      "land": "episodes/e18-land3.mp4",
+      "port": "episodes/e18-port3.mp4"
+    },
+    "19": {
+      "land": "episodes/e19-land3.mp4",
+      "port": "episodes/e19-port3.mp4"
+    },
+    "20": {
+      "land": "episodes/e20-land3.mp4",
+      "port": "episodes/e20-port3.mp4"
+    },
+    "21": {
+      "land": "episodes/e21-land3.mp4",
+      "port": "episodes/e21-port3.mp4"
+    },
+    "22": {
+      "land": "episodes/e22-land3.mp4",
+      "port": "episodes/e22-port3.mp4"
+    },
+    "23": {
+      "land": "episodes/e23-land3.mp4",
+      "port": "episodes/e23-port3.mp4"
+    },
+    "24": {
+      "land": "episodes/e24-land3.mp4",
+      "port": "episodes/e24-port3.mp4"
+    },
+    "25": {
+      "land": "episodes/e25-land3.mp4",
+      "port": "episodes/e25-port3.mp4"
+    }
   }
 }
